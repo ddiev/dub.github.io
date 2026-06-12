@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+a {
+    color: green;
+    text-decoration: none;
+    background-color: rgb(71, 156, 206);
+    border-radius: 10PX;
+    padding: 8PX 15PX;
+}
+
+body {
+    font-family: "Montserrat";
+    background-color: rgb(66, 214, 167);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+li {
+    list-style: none;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    width: 5%;
+    height: auto;
+}
+
+.nav-container {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.red {
+    color: white;
+    background-color: orange;
+    text-decoration: none;
+    border-radius: 15px;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.main_content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+h1 {
+    width: 450px;
+    font-size: 40px;
+}
+
+.main_text {
+    font-size: 30px;
+}
+
+.foter-btn {
+    background-color: rgb(125, 218, 20);
+    font-size: 20px;
+    padding: 20px 70px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+.main-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    background-color: rgb(71, 46, 95);
+    margin-top: 100px;
+    padding: 30px;
+}
+
+.footer-text h2 {
+    font-size: 20px;
+    color: white;
+}
+
+.footer-text p {
+    font-size: 22px;
+    color: white;
+    margin-top: -15px;
+}
+
+.contact-dog {
+    width: 30%;
+}
+
+.main-contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding: 20px;
+}
+
+.text-contact p {
+    font-size: 20px;
+}
+
+.text-contact h2 {
+    font-size: 30px;
+}
+
+@media (max-width: 1024px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 60px;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    ul {
+        padding: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .main_content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    h1 {
+        width: 100%;
+        max-width: 450px;
+        font-size: 36px;
+    }
+
+    .main_content img {
+        max-width: 80%;
+        height: auto;
+    }
+
+    .main-footer {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .footer-text p {
+        margin-top: 10px;
+    }
+
+    .main-contact {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .contact-dog {
+        width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    ul {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .main_text {
+        font-size: 20px;
+    }
+
+    .foter-btn {
+        padding: 15px 40px;
+        font-size: 16px;
+    }
+
+    .footer-text h2 {
+        font-size: 18px;
+    }
+
+    .footer-text p {
+        font-size: 16px;
+    }
+
+    .contact-dog {
+        width: 70%;
+    }
+
+    .text-contact h2 {
+        font-size: 24px;
+    }
+
+    .text-contact p {
+        font-size: 16px;
+    }
+}
